@@ -119,14 +119,4 @@ Estou aberta a projetos freelance, parcerias e colaborações — principalmente
 
 <br>
 
-## Estatísticas do GitHub
-
-<div align="center">
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=futura-programadora&show_icons=true&count_private=true&hide_title=true&theme=radical)
-
-![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=futura-programadora&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
 </div>
